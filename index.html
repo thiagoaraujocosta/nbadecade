@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA 2015-2025 | Uma Década Épica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <span class="nav-logo">🏀</span>
+                <span class="nav-title">NBA 2015-2025</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link active">Início</a></li>
+                <li><a href="#campeoes" class="nav-link">Campeões</a></li>
+                <li><a href="#premios" class="nav-link">Prêmios</a></li>
+                <li><a href="#estatisticas" class="nav-link">Estatísticas</a></li>
+                <li><a href="#momentos" class="nav-link">Momentos</a></li>
+                <li><a href="#jogadores" class="nav-link">Jogadores</a></li>
+                <li><a href="#conclusao" class="nav-link">Conclusão</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Os Últimos 10 Anos da NBA</h1>
+            <h2 class="hero-subtitle">Uma Década Épica (2015-2025)</h2>
+            <p class="hero-description">
+                De 2015 a 2025, a NBA nos presenteou com momentos inesquecíveis! Dinastias surgiram e caíram, 
+                novos astros brilharam, recordes foram quebrados, e a liga nunca foi tão emocionante. 
+                Prepare-se para reviver a década mais épica do basquete! 🔥
+            </p>
+            <a href="#campeoes" class="hero-cta">Explore a Década</a>
+        </div>
+    </section>
+
+    <!-- Champions Section -->
+    <section id="campeoes" class="section">
+        <div class="container">
+            <h2 class="section-title">🏆 Campeões da NBA (2015-2025)</h2>
+            <p class="section-intro">Onze anos de pura adrenalina! Veja quem levou o Larry O'Brien Trophy para casa:</p>
+            <div class="timeline" id="championsTimeline"></div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="premios" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">🏅 Prêmios Individuais</h2>
+            <p class="section-intro">Os melhores dos melhores! Confira os prêmios mais cobiçados da liga:</p>
+            
+            <div class="tabs">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="mvp">MVP da Temporada</button>
+                    <button class="tab-btn" data-tab="rookie">Rookie of the Year</button>
+                    <button class="tab-btn" data-tab="dpoy">DPOY</button>
+                </div>
+                
+                <div class="tabs-content">
+                    <div class="tab-panel active" id="mvp">
+                        <div class="awards-grid" id="mvpGrid"></div>
+                    </div>
+                    <div class="tab-panel" id="rookie">
+                        <div class="awards-grid" id="rookieGrid"></div>
+                    </div>
+                    <div class="tab-panel" id="dpoy">
+                        <div class="awards-grid" id="dpoyGrid"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="estatisticas" class="section">
+        <div class="container">
+            <h2 class="section-title">📊 Estatísticas Memoráveis</h2>
+            <p class="section-intro">Números que entraram para a história e nunca vamos esquecer:</p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🔥</div>
+                    <div class="stat-number">73-9</div>
+                    <div class="stat-label">Warriors 2016</div>
+                    <p class="stat-description">Melhor campanha da história da temporada regular!</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">💜</div>
+                    <div class="stat-number">60</div>
+                    <div class="stat-label">Kobe Bryant 2016</div>
+                    <p class="stat-description">60 pontos no último jogo da carreira. Lendário!</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">🦌</div>
+                    <div class="stat-number">50</div>
+                    <div class="stat-label">Giannis 2021</div>
+                    <p class="stat-description">50 pontos no Jogo 6 das Finais para fechar o título!</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">👑</div>
+                    <div class="stat-number">40,474</div>
+                    <div class="stat-label">LeBron James</div>
+                    <p class="stat-description">Maior pontuador da história da NBA!</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-number">3,747</div>
+                    <div class="stat-label">Stephen Curry</div>
+                    <p class="stat-description">Recordista de bolas de três na carreira!</p>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-number">16-1</div>
+                    <div class="stat-label">Warriors 2017</div>
+                    <p class="stat-description">Melhor desempenho de playoffs da história!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Iconic Moments Section -->
+    <section id="momentos" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">⭐ Momentos Icônicos</h2>
+            <p class="section-intro">Aqueles momentos que pararam o mundo e ficaram para sempre na memória:</p>
+            
+            <div class="moments-grid" id="momentsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Players Highlight Section -->
+    <section id="jogadores" class="section">
+        <div class="container">
+            <h2 class="section-title">🌟 Jogadores Destaque da Década</h2>
+            <p class="section-intro">Os craques que definiram essa era e deixaram suas marcas indeléveis:</p>
+            
+            <div class="players-grid" id="playersGrid"></div>
+        </div>
+    </section>
+
+    <!-- Conclusion Section -->
+    <section id="conclusao" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">🎬 Reflexão Final</h2>
+            
+            <div class="conclusion-content">
+                <p class="conclusion-text">
+                    Que jornada! De 2015 a 2025, a NBA nos deu absolutamente TUDO que um fã de basquete 
+                    poderia pedir. Foi uma década de quebra de recordes, rivalidades épicas, viradas 
+                    impossíveis e jogadas que vamos mostrar para nossos netos.
+                </p>
+                
+                <div class="highlights-box">
+                    <h3>Principais Destaques da Década:</h3>
+                    <ul class="highlights-list">
+                        <li>🏆 <strong>6 franquias diferentes</strong> conquistaram títulos</li>
+                        <li>🔥 A <strong>dinastia dos Warriors</strong> com 4 títulos</li>
+                        <li>👑 <strong>LeBron</strong> se tornou o maior pontuador da história</li>
+                        <li>🎯 <strong>Stephen Curry</strong> revolucionou o jogo com as bolas de três</li>
+                        <li>🌍 <strong>Jogadores internacionais</strong> dominaram (Giannis, Jokić, Luka)</li>
+                        <li>🦠 A <strong>bolha da Disney</strong> salvou uma temporada</li>
+                        <li>🏀 Novas estrelas surgiram: <strong>SGA, Wemby, Luka</strong></li>
+                        <li>📈 A liga cresceu globalmente como nunca antes</li>
+                    </ul>
+                </div>
+                
+                <p class="conclusion-text">
+                    O melhor de tudo? <strong>O futuro parece ainda mais brilhante!</strong> Com jovens 
+                    talentos surgindo, rivalidades se formando, e a liga mais competitiva do que nunca, 
+                    os próximos 10 anos prometem ser igualmente épicos. 🚀
+                </p>
+                
+                <div class="quote-box">
+                    <p class="quote-text">"Essa foi a década em que o basquete se tornou verdadeiramente global, 
+                    onde os impossíveis se tornaram realidade, e onde cada temporada tinha um novo plot twist."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🏀 NBA 2015-2025</h4>
+                    <p>Uma celebração da década mais épica do basquete profissional.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Sobre</h4>
+                    <p>Este site é uma homenagem aos fãs que viveram cada momento dessa jornada incrível.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Feito com ❤️ por fãs de basquete</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NBA Decade Review. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
